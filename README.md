@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-[![Listening on Spotify](https://estats.elonhu.com/api/badge.svg?k=cmFuY2hvaG9v.McIcjTXIZn0Brtl4&theme=compact)](https://estats.elonhu.com)
+[![Listening on Spotify](https://estats.elonhu.com/api/badge.svg?k=cmFuY2hvaG9v.McIcjTXIZn0Brtl4)](https://estats.elonhu.com)
 
 <!--
 **elonwoohoo/elonwoohoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
